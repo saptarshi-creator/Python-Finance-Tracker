@@ -1,36 +1,64 @@
-# Python Finance Tracker
+<!-- Finance Tracker README -->
 
-A command-line finance tracker built with Python. It lets you record income and expenses, review transactions over a date range, calculate financial summaries, and visualise your finances with daily and monthly graphs.
+<div align="center">
 
-## Features
+# 💚 Python Finance Tracker
 
-- Add income and expense transactions
-- Save transaction data in a CSV file
-- Filter transactions by date range
-- Calculate total income and expenses
-- Calculate net savings
-- Display daily income/expense graphs
-- Display monthly income/expense graphs
+### Track income. Understand expenses. Make better financial decisions.
 
-## Tech stack
+A simple command-line application for recording transactions, reviewing your finances, and visualising income and expenses with Python.
 
-- **Python** — application logic
-- **Pandas** — reading and analysing transaction data
-- **Matplotlib** — charts and visualisations
-- **CSV** — local transaction storage
+<br/>
 
-## Project files
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualisation-11557C?style=for-the-badge)
+![CSV](https://img.shields.io/badge/Storage-CSV-239B56?style=for-the-badge)
+
+</div>
+
+---
+
+## 🌿 About the Project
+
+**Python Finance Tracker** helps you keep a record of your income and expenses through a straightforward terminal-based interface.
+
+Transactions are stored locally in a CSV file. The application uses Pandas to work with the data and Matplotlib to create daily and monthly visual reports.
+
+## ✨ What You Can Do
+
+| 💰 Income & Expenses | 📅 Date Filtering |
+|:---|:---|
+| Record income and expense transactions. | Review transactions within a selected date range. |
+
+| 📊 Financial Summaries | 📈 Visual Reports |
+|:---|:---|
+| Calculate total income, expenses, and net savings. | View daily and monthly income/expense graphs. |
+
+## 🧰 Built With
+
+<div align="left">
+
+| Technology | How it is used |
+|:---|:---|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="22" alt="Python"/> **Python** | Main application logic |
+| **Pandas** | Reading, filtering, and analysing transaction data |
+| **Matplotlib** | Creating financial charts |
+| **CSV** | Saving transaction records locally |
+
+</div>
+
+## 🗂️ Project Structure
 
 ```text
 Python-Finance-Tracker/
 ├── data_entry.py       # Collects and validates transaction details
 ├── main.py             # Main finance tracker application
 ├── requirements.txt    # Required Python packages
-├── .gitignore
 └── README.md
 ```
 
-## Getting started
+## 🚀 Getting Started
 
 ### 1. Clone the repository
 
@@ -39,31 +67,33 @@ git clone https://github.com/saptarshi-creator/Python-Finance-Tracker.git
 cd Python-Finance-Tracker
 ```
 
-### 2. Install dependencies
+### 2. Install the dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Run the application
+### 3. Run the tracker
 
 ```bash
 python main.py
 ```
 
-The application stores transactions in `finance_data.csv`. This file is created locally when the tracker is first run.
+The application creates and uses `finance_data.csv` locally to store transaction records.
 
-## What I practised
+## 📚 What I Practised
 
-- Splitting a program across multiple Python files
+- Organising a Python application across multiple files
 - Taking and validating user input
 - Working with dates and date ranges
 - Reading and writing CSV files
-- Analysing tabular data with Pandas
+- Analysing data with Pandas
 - Creating charts with Matplotlib
 
-## Author
+---
 
-**Saptarshi**
+<div align="center">
 
-A hands-on project for learning Python and building practical applications.
+**Built with Python, curiosity, and a little financial discipline.** 💚
+
+</div>
